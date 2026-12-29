@@ -1,0 +1,16 @@
+{
+  "name": "dshm-custom-bubble",
+  "version": "1.0.0",
+  "description": "Customizable avatar bubbles for DSH Web.",
+  "type": "module",
+  "main": "index.js",
+  "dsh": {
+    "client": { "platform": "web", "inject": [] },
+    "bundle": { "patch": "./cordis.patch.yml" }
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  }
+}
